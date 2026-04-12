@@ -35,10 +35,10 @@ A simple and interactive **Tic-Tac-Toe web application** built using HTML, CSS, 
 ## 📂 Project Structure
 
 Tic-Tac-Toe/
-│── index.html
-│── style.css
-│── script.js
-└── README.md
+- │── index.html
+- │── style.css
+- │── script.js
+- └── README.md
 
 
 ---
