@@ -1,5 +1,8 @@
 # 🎮 Tic-Tac-Toe Game
 
+<img width="1342" height="893" alt="image" src="https://github.com/user-attachments/assets/a1352fbf-7f45-4066-8f56-ecd6fb2b5593" />
+
+
 A simple and interactive **Tic-Tac-Toe web application** built using HTML, CSS, and JavaScript. Play against another player on the same device and enjoy a clean, responsive UI.
 
 ---
